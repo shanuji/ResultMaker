@@ -1,0 +1,6 @@
+{
+  "name": "ResultMaster",
+  "description": "ResultMaster - Your Excel Workbook Replacement. Manage subjects, components, marks, calculations, and generate Excel sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
